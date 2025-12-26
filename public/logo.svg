@@ -1,0 +1,15 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="white"
+    strokeWidth="1.6"
+    className="h-5 w-5"
+    aria-hidden="true"
+  >
+    <path
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      d="M12 3c4.418 0 8 3.582 8 8 0 4.418-3.582 8-8 8-3.256 0-6.043-1.951-7.298-4.763a1 1 0 0 1 .322-1.213l4.558-3.293a2 2 0 0 1 2.295-.03l1.95 1.3a1 1 0 0 0 1.112-.01l2.126-1.455a1 1 0 0 0 .098-1.57C16.452 6.613 14.48 5 12 5a7.97 7.97 0 0 0-4.631 1.488l-.76.55"
+    />
+  </svg>
